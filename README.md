@@ -6,10 +6,10 @@ A simple static website containerized with Docker, deployed using Kubernetes (Mi
 
 ## Project Structure
 static-web-k8s/
-│── index.html
-│── Dockerfile
-│── deployment.yaml
-│── service.yaml
+  ─ index.html
+  ─ Dockerfile
+  ─ deployment.yaml
+  ─ service.yaml
 
 ---
 
